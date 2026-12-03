@@ -2,7 +2,7 @@ import { initLabs } from './lab.js';
 
 const projects = [
   {id:'dokkaebi',name:'도깨비의세계',company:'슈퍼캣',period:'2025.12 — 2026.09',role:'레벨 파트장 · 퀘스트·시나리오 총괄',image:'dokkaebi.png',tags:['level','quest'],summary:'신규 맵 17개 설계와 퀘스트·시나리오 총괄, 오프닝·튜토리얼 제작을 맡았습니다.',items:['레벨 디자이너 1인으로 필드 7개, 콘텐츠 맵·길드 던전 6개, 업데이트 스펙 필드 4개를 설계했습니다.','세계관·시나리오와 지역 제작의 연결을 조율하고, NPC·몬스터·오브젝트 배치와 관련 데이터를 작업했습니다.','오프닝과 튜토리얼을 직접 제작하고, 보스 등장과 접근을 단계별 조건으로 구성했습니다.','AI의 대사 초안과 반복 배치 결과를 검토하고 IP 문체, 전후 문맥, NPC 위치·시선을 수정했습니다.'],gallery:[['dokkaebi-map.png','기존 포트폴리오 수록 지역 화면'],['dokkaebi-field.png','기존 포트폴리오 수록 필드 화면']],note:'맵 17개에는 업데이트 스펙 필드 4개가 포함됩니다. 전부 출시되었다는 의미는 아닙니다.'},
-  {id:'archeage',name:'아키에이지 워',company:'엑스엘게임즈',period:'2021.08 — 2025.11',role:'레벨·콘텐츠 기획',image:'archeage.png',tags:['level','quest','content'],summary:'3개 랜드스케이프의 필드와 지역 퀘스트, 보스 전투·공성전 시스템을 기획했습니다.',items:['필드 콘셉트와 레벨을 설계하고, 몬스터·NPC·오브젝트 배치 및 동선을 구성했습니다.','보스 비헤이비어 트리와 스킬을 설계하고 전투 흐름을 조정했습니다.','공성전의 선포, 진행, 보상과 HUD 등 플레이 흐름을 기획했습니다.','지역별 퀘스트·NPC 대사와 인트로·튜토리얼을 작업했습니다.','콘텐츠 온·오프 제어와 레드닷 UX 시스템을 기획했습니다.'],gallery:[['archeage-map.png','에디터 작업 화면 · 기존 포트폴리오 수록']],video:['M_av6t5F1vg',0,'아키에이지 워 공개 영상'],note:'보스 AI는 게임의 행동 로직을 의미합니다. 생성형 AI 활용 경험과 별개의 업무입니다.'},
+  {id:'archeage',name:'아키에이지 워',company:'엑스엘게임즈',period:'2021.08 — 2025.11',role:'레벨·콘텐츠 기획',image:'archeage.png',tags:['level','quest','content'],summary:'3개 랜드스케이프의 필드와 지역 퀘스트, 보스 전투·공성전 시스템을 기획했습니다.',items:['필드 콘셉트와 레벨을 설계하고, 몬스터·NPC·오브젝트 배치 및 동선을 구성했습니다.','에아나드의 환영의 시스템 기획, 레벨 설계와 콘텐츠 제작을 전담했습니다. 아드라스의 시종 처치를 보스 구역 진입 조건으로 연결했습니다.','보스 비헤이비어 트리와 스킬을 설계하고 전투 흐름을 조정했습니다.','공성전의 선포, 진행, 보상과 HUD 등 플레이 흐름을 기획했습니다.','지역별 퀘스트·NPC 대사와 인트로·튜토리얼을 작업했습니다.','콘텐츠 온·오프 제어와 레드닷 UX 시스템을 기획했습니다.'],gallery:[['archeage-map.png','에디터 작업 화면 · 기존 포트폴리오 수록']],video:['M_av6t5F1vg',0,'아키에이지 워 공개 영상'],note:'보스 AI는 게임의 행동 로직을 의미합니다. 생성형 AI 활용 경험과 별개의 업무입니다.'},
   {id:'stoneage',name:'스톤에이지 월드',company:'넷마블엔투',period:'2019.07 — 2021.05',role:'콘텐츠·퀘스트 기획',image:'stoneage.png',tags:['level','quest','content'],summary:'도적의 아지트, 보스 레이드와 UI·UX 리뉴얼, 라이브 콘텐츠를 담당했습니다.',items:['반복 파밍 던전인 도적의 아지트의 콘셉트, 레벨, 퀘스트 동선, NPC·몬스터 배치와 UI를 기획했습니다.','전체 UI·UX 리뉴얼과 신규·복귀 이용자 시스템을 기획했습니다.','고대 맹수왕 보스 레이드, 이벤트와 업적·보상 테이블을 작업했습니다.','퀘스트·시나리오·NPC 대사와 관련 데이터를 작성했습니다.'],gallery:[['stoneage-dungeon.png','도적의 아지트 레벨 자료'],['ui-before.png','UI 리뉴얼 이전 화면'],['ui-after.png','UI 리뉴얼 이후 화면']],note:'이미지는 기존 포트폴리오에서 가져왔습니다. 게임 전체가 아닌 위의 담당 업무를 소개합니다.'},
   {id:'eos',name:'에오스 레드',company:'블루포션게임즈',period:'2018.04 — 2019.06',role:'콘텐츠 파트장',image:'eos.png',tags:['level','quest','content'],summary:'초기 세계관·퀘스트와 지역 제작, 튜토리얼·프롤로그를 담당했습니다.',items:['초기 콘셉트와 세계관을 바탕으로 퀘스트·지역 제작을 진행하고 배경 부서와 협업했습니다.','스토리·NPC 대사·데이터를 작성하고 동선과 배치를 구성했습니다.','튜토리얼·프롤로그를 작업하고 영상 콘티·녹음 관련 업무를 진행했습니다.'],gallery:[['eos-story.png','퀘스트·지역 제작 자료 · 기존 포트폴리오 수록']],note:'초기 개발 단계에서 담당한 업무입니다. 상세 자료는 기존 포트폴리오에 수록했습니다.'},
   {id:'kuf',name:'킹덤언더파이어2',company:'블루사이드',period:'2014.10 — 2017.07',role:'레벨·콘텐츠 기획',image:'kuf.png',tags:['level','quest','content'],summary:'필드·도시와 레이드, Lua 미션 이벤트, 컷신을 제작했습니다.',items:['카펠렌 도시와 필드의 레이아웃·기획 문서·3D 지형을 작업했습니다.','Lua 스크립트로 미션 이벤트를 구성하고 레이드·파티 HUD와 이벤트 스케줄러를 기획했습니다.','자체 도구로 카메라, 스크립트, 대사를 연결해 컷신을 제작했습니다.'],gallery:[['kuf-process.png','도시 설계 과정'],['kuf-level.png','레벨 에디터 화면'],['kuf-script.png','Lua 스크립트 작업 자료'],['kuf-progression.png','콘텐츠 배치 도식과 성장·경험치 산정 자료']],note:'스크립트와 지형 이미지는 기존 공개용 포트폴리오 수록 자료입니다.'},
@@ -11,13 +11,57 @@ const projects = [
 
 // 공개 자료는 콘텐츠를 보여 주는 참고 기록이며 영상의 저작자는 각 게시자입니다.
 const publicMedia = [
- {project:'stoneage',kind:'이용자 플레이 영상',title:'도적의 아지트 · 전투와 보상',image:'stoneage-dungeon.png',video:'2uDkPn5lYvg',start:0,source:'깨비야 · 2020.07.23',url:'https://www.youtube.com/watch?v=2uDkPn5lYvg',role:'담당: 콘텐츠 콘셉트·맵·퀘스트 동선·NPC/몬스터 배치·UI',description:'공개 플레이에서 던전의 전투와 보상 흐름을 확인할 수 있습니다.',related:'https://ch.netmarble.com/Newsroom/PressRelease/Detail?bbs_code=1014&post_seq=1537',relatedLabel:'넷마블 공식 소개'},
- {project:'archeage',kind:'이용자 공성전 중계',title:'렐름 공성전 · 실제 플레이',image:'archeage-map.png',video:'mijd2-owmzA',start:5174,source:'윤이TV · 2024.06.09',url:'https://www.youtube.com/watch?v=mijd2-owmzA&t=5174s',role:'담당: 렐름 공성전 선포·진행·보상·HUD 기획',description:'여러 길드가 참여하는 공성전의 실제 진행 화면입니다. 중계 영상의 약 1시간 26분부터 연결합니다.',related:'https://www.kakaogamescorp.com/news/press/detail/1757',relatedLabel:'카카오게임즈 공식 소개'}
+ {project:'stoneage',kind:'이용자 플레이 영상',title:'도적의 아지트 · 전투와 보상',image:'stoneage-dungeon.png',video:'2uDkPn5lYvg',start:0,source:'깨비야 · 2020.07.23',url:'https://www.youtube.com/watch?v=2uDkPn5lYvg',role:'담당: 콘텐츠 콘셉트·맵·퀘스트 동선·NPC/몬스터 배치·UI',description:'깨비야의 던전 공략·보상 영상입니다. 횃불과 층 이동의 근거는 도적의 아지트 사례에 별도로 연결했습니다.',related:'https://ch.netmarble.com/Newsroom/PressRelease/Detail?bbs_code=1014&post_seq=1537',relatedLabel:'넷마블 공식 소개'},
+ {project:'archeage',kind:'이용자 공성전 중계',title:'렐름 공성전 · 실제 플레이',image:'archeage-map.png',video:'mijd2-owmzA',start:5174,source:'윤이TV · 2024.06.09',url:'https://www.youtube.com/watch?v=mijd2-owmzA&t=5174s',role:'담당: 렐름 공성전 선포·진행·보상·HUD 기획',description:'첫 렐름 공성전 공개 중계입니다. 링크는 1:26:14 탐색 지점으로 연결됩니다.',related:'https://www.kakaogamescorp.com/news/press/detail/1757',relatedLabel:'카카오게임즈 공식 소개'}
 ];
 function mediaMarkup(items,compact=false){
  return `<div class="public-media-grid${compact?' compact':''}">${items.map(m=>`<article class="public-media-card"><button class="public-media-image" data-video="${m.video}" data-start="${m.start}" data-title="${m.title} · ${m.source}" aria-label="${m.title} 영상 보기"><img src="assets/${m.image}" alt="${m.title} 관련 기존 포트폴리오 작업 자료" loading="lazy"><span class="media-play"><i class="play-icon" aria-hidden="true"></i>플레이 영상 보기</span></button><div class="public-media-copy"><p class="media-kind">${m.kind}</p><h3>${m.title}</h3><p>${m.description}</p><p class="media-role">${m.role}</p><p class="media-source">출처: ${m.source}</p><div class="media-links"><a class="text-link" href="${m.url}" target="_blank" rel="noopener">YouTube에서 보기</a><a class="text-link" href="${m.related}" target="_blank" rel="noopener">${m.relatedLabel}</a></div></div></article>`).join('')}</div>`;
 }
-document.querySelector('#public-media-grid').innerHTML=mediaMarkup(publicMedia);
+const dungeonCases = `
+  <article class="case-feature" id="bandit-hideout">
+    <div class="case-image">
+      <a href="assets/stoneage-dungeon.png" target="_blank" rel="noopener" aria-label="도적의 아지트 1층 맵 확대">
+        <img src="assets/stoneage-dungeon.png" alt="도적의 아지트 1층 맵. 카탄 마을 외곽 출구와 1층 경비가 왼쪽 아래, 2층 입구가 오른쪽 위에 표시되어 있습니다." loading="lazy" style="display:block;width:100%;height:auto">
+      </a>
+      <span class="image-caption">스톤에이지 월드 · 도적의 아지트 1층 맵</span>
+    </div>
+    <div class="case-story">
+      <p class="case-kicker">던전 진행 설계</p>
+      <h3>도적의 아지트</h3>
+      <p>반복 파밍 던전의 콘셉트부터 맵, 퀘스트 동선, NPC·몬스터 배치와 UI까지 기획했습니다.</p>
+      <dl class="decision-list">
+        <div><dt>1층 구성</dt><dd>카탄 마을 외곽 출구, 아지트 1층 경비, 2층 입구를 맵에서 볼 수 있습니다.</dd></div>
+        <div><dt>층 이동 조건</dt><dd>각 층에서 횃불을 얻어 다음 층으로 진행합니다.</dd></div>
+        <div><dt>플레이 화면</dt><dd>공략 본문의 ‘횃불 모양’ 아래 두 번째 이미지에서 빨간 원으로 표시된 횃불을 볼 수 있습니다. 촬영 층과 이동 전후는 미확인입니다.</dd></div>
+      </dl>
+      <div class="media-links">
+        <a class="text-link" href="https://ch.netmarble.com/Newsroom/PressRelease/Detail?bbs_code=1014&amp;post_seq=1537" target="_blank" rel="noopener">넷마블 출시 자료</a>
+        <a class="text-link" href="https://gall.dcinside.com/mgallery/board/view/?id=stoneageworld&amp;no=59675#:~:text=횃불%20모양" target="_blank" rel="noopener">공략 원문에서 횃불 보기</a>
+      </div>
+    </div>
+  </article>
+  <article class="case-ai" id="ayanad-mirage">
+    <div class="case-ai-copy">
+      <p class="case-kicker">아키에이지 워 · 매칭 던전</p>
+      <h3>에아나드의 환영</h3>
+      <p>담당 던전의 시스템 기획, 레벨 설계와 콘텐츠 제작을 전담했습니다. 중간 전투의 결과가 맵을 바꾸고 최종 보스 구역으로 이어지도록 설계했습니다.</p>
+      <p>다리 생성 전후의 플레이 화면은 미확인입니다.</p>
+      <div class="media-links">
+        <a class="text-link" href="https://www.kakaogamescorp.com/news/press/detail/1942?page=7" target="_blank" rel="noopener">카카오게임즈 출시 자료</a>
+        <a class="text-link" href="https://m-aw.kakaogames.com/en/news/updates/view/?id=5172" target="_blank" rel="noopener">해외 패치 노트 · 통로 표시 수정</a>
+      </div>
+    </div>
+    <div class="workflow" role="group" aria-label="공식 출시 규칙을 바탕으로 재구성한 설계 도해">
+      <p class="caption">설계 도해 · 공식 출시 규칙을 바탕으로 재구성</p>
+      <div class="workflow-row"><span class="workflow-tag">조건</span><h4>아드라스의 시종 처치</h4><p>중간 전투를 완료합니다.</p></div>
+      <div class="workflow-row"><span class="workflow-tag">공간 변화</span><h4>다리 생성</h4><p>건너갈 수 있는 통로가 열립니다.</p></div>
+      <div class="workflow-row"><span class="workflow-tag">목적지</span><h4>오만의 아드라스</h4><p>열린 다리를 건너 보스 구역에 진입합니다.</p></div>
+    </div>
+  </article>`;
+const publicMediaSection = document.querySelector('#public-media');
+publicMediaSection.insertAdjacentHTML('beforebegin', dungeonCases);
+document.querySelector('#case-title').innerHTML = '어떻게 만들었는지<br>제작 사례로 설명합니다.';
+document.querySelector('#public-media-grid').innerHTML = mediaMarkup(publicMedia);
 
 const labels={level:'레벨 디자인',quest:'퀘스트·시나리오',content:'콘텐츠·시스템'};
 const grid=document.querySelector('#project-grid');
